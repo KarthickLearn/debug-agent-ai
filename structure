@@ -1,0 +1,21 @@
+docs/
+│
+├── architecture/
+│   ├── system-design.md
+│   ├── component-diagram.md
+│   ├── sequence-diagram.md
+│   ├── deployment-architecture.md
+│   └── data-flow.md
+│
+├── design/
+│   ├── agent-workflow.md
+│   ├── tool-architecture.md
+│   ├── rag-pipeline.md
+│   └── vector-indexing.md
+│
+├── api/
+│   ├── chat-api.md
+│   ├── ingest-api.md
+│   └── streaming-api.md
+│
+└── images/
